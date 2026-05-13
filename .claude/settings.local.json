@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /Users/jordywhitehouse/Kaizen/Whatsapp 2>/dev/null && echo \"---\" && ls /Users/jordywhitehouse/Kaizen/ 2>/dev/null)",
+      "Read(//Users/jordywhitehouse/Kaizen/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/jordywhitehouse/.nvm/versions/**)",
+      "Read(//Users/jordywhitehouse/.volta/bin/**)",
+      "Read(//Users/jordywhitehouse/**)",
+      "Bash(brew install *)",
+      "Bash(npm --version)",
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --app --eslint --use-npm --no-src-dir --turbopack --import-alias \"@/*\" --skip-install --yes)",
+      "Read(//private/tmp/**)",
+      "Bash(rm -rf recruitwa)",
+      "Bash(npx --yes create-next-app@latest recruitwa --typescript --tailwind --app --eslint --use-npm --no-src-dir --turbopack --import-alias \"@/*\" --skip-install --yes)",
+      "Bash(cp -r /tmp/recruitwa/. /Users/jordywhitehouse/Kaizen/Whatsapp/)",
+      "Bash(rm -rf /tmp/recruitwa)",
+      "Bash(npm install *)",
+      "Bash(npm view *)",
+      "Bash(mkdir -p /Users/jordywhitehouse/Kaizen/Whatsapp/lib/messaging /Users/jordywhitehouse/Kaizen/Whatsapp/components /Users/jordywhitehouse/Kaizen/Whatsapp/app/\\\\\\(app\\\\\\)/jobs/new /Users/jordywhitehouse/Kaizen/Whatsapp/app/\\\\\\(app\\\\\\)/jobs/\\\\[id\\\\] /Users/jordywhitehouse/Kaizen/Whatsapp/app/\\\\\\(app\\\\\\)/candidates/new /Users/jordywhitehouse/Kaizen/Whatsapp/app/\\\\\\(app\\\\\\)/reports /Users/jordywhitehouse/Kaizen/Whatsapp/app/\\\\\\(app\\\\\\)/settings /Users/jordywhitehouse/Kaizen/Whatsapp/app/signin)",
+      "Bash(mkdir -p \"/Users/jordywhitehouse/Kaizen/Whatsapp/app/\\(app\\)/jobs/new\" \"/Users/jordywhitehouse/Kaizen/Whatsapp/app/\\(app\\)/jobs/[id]/send\")",
+      "Bash(npx prisma *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"/ -> %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"/jobs -> %{http_code}\\\\n\" http://localhost:3000/jobs)",
+      "Bash(curl -s -o /dev/null -w \"/jobs/job_1 -> %{http_code}\\\\n\" http://localhost:3000/jobs/job_1)",
+      "Bash(curl -s -o /dev/null -w \"/jobs/job_1/send -> %{http_code}\\\\n\" http://localhost:3000/jobs/job_1/send)",
+      "Bash(curl -s -o /dev/null -w \"/candidates -> %{http_code}\\\\n\" http://localhost:3000/candidates)",
+      "Bash(node -e \"const c = require\\('@prisma/client'\\); console.log\\(Object.keys\\(c\\).filter\\(k => /^[A-Z]/.test\\(k\\)\\).slice\\(0,30\\)\\)\")",
+      "Bash(pkill -f \"next dev\")",
+      "Read(//usr/bin/**)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(mkdir -p \"/Users/jordywhitehouse/Kaizen/Whatsapp/app/\\(app\\)/jobs/[id]/edit\")",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"/jobs/job_1/edit -> %{http_code}\\\\n\" http://localhost:3000/jobs/job_1/edit)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"/jobs/job_1 -> %{http_code}\\\\n\" http://localhost:3000/jobs/job_1)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000/login)"
+    ],
+    "additionalDirectories": [
+      "/Users/jordywhitehouse/Kaizen/Whatsapp/app/(app)/jobs",
+      "/Users/jordywhitehouse/Kaizen/Whatsapp/app/(app)/jobs/[id]"
+    ]
+  }
+}
