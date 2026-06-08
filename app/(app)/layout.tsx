@@ -1,6 +1,8 @@
+import { connection } from "next/server";
 import { Sidebar } from "@/components/sidebar";
 
-export default function AppLayout({ children }: { children: React.ReactNode }) {
+export default async function AppLayout({ children }: { children: React.ReactNode }) {
+  await connection();
   return (
     <div className="flex min-h-screen">
       <Sidebar />
